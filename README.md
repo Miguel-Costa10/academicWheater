@@ -91,7 +91,7 @@ Para executar o projeto, é necessário ter:
 ### 6.1. Clonar o repositório
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/Miguel-Costa10/academicWheater.git
 ```
 
 Entre na pasta do projeto:
